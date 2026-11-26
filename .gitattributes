@@ -1,0 +1,4 @@
+# keep certificates and hash tables byte-exact so sha256.txt stays valid
+attack/certs/** -text
+verify/certs/** -text
+*.gz binary

@@ -1,0 +1,21 @@
+[5,22] x-only clauses: mine=136136 theirs=136136 equal=True
+[5,22] PB probes (w, sat): [(10885, True), (6866, False), (10833, True), (10282, False), (10832, True), (10422, False), (10943, True), (7064, False), (10985, True), (6630, False)]  ok (9.5s)
+[5,22] my drat-trim re-run on claimant files: ['s VERIFIED'] (11.8s)
+[5,21] x-only clauses: mine=136136 theirs=136136 equal=True
+[5,21] PB probes (w, sat): [(8813, True), (5755, False), (8728, True), (5476, False), (8722, True), (4861, False), (8836, True), (5916, False), (8771, True), (5584, False)]  ok (8.5s)
+[5,21] my drat-trim re-run on claimant files: ['s VERIFIED'] (11.5s)
+[5,20] x-only clauses: mine=136136 theirs=136136 equal=True
+[5,20] PB probes (w, sat): [(7120, True), (6903, False), (6949, True), (5815, False), (6943, True), (6020, False), (6982, True), (4251, False), (6941, True), (4111, False)]  ok (15.1s)
+[5,20] my drat-trim re-run on claimant files: ['s VERIFIED'] (16.9s)
+[5,19] x-only clauses: mine=136136 theirs=136136 equal=True
+[5,19] PB probes (w, sat): [(5463, True), (3426, False), (5469, True), (5049, False), (5471, True), (5184, False), (5455, True), (3503, False), (5441, True), (3332, False)]  ok (10.8s)
+[5,19] my drat-trim re-run on claimant files: ['s VERIFIED'] (13.8s)
+[5,18] x-only clauses: mine=136136 theirs=136136 equal=True
+[5,18] PB probes (w, sat): [(4209, True), (2797, False), (4261, True), (2711, False), (4232, True), (2343, False), (4228, True), (2875, False), (4232, True), (2709, False)]  ok (8.6s)
+[5,18] my drat-trim re-run on claimant files: ['s VERIFIED'] (22.2s)
+[5,17] x-only clauses: mine=136136 theirs=136136 equal=True
+[5,17] PB probes (w, sat): [(3196, True), (1941, False), (3195, True), (2762, False), (3189, True), (2836, False), (3193, True), (1981, False), (3189, True), (1898, False)]  ok (7.7s)
+[5,17] my drat-trim re-run on claimant files: ['s VERIFIED'] (56.6s)
+[5,16] x-only clauses: mine=136136 theirs=136136 equal=True
+[5,16] PB probes (w, sat): [(2374, True), (1531, False), (2368, True), (2353, False), (2370, True), (2281, False), (2368, True), (1572, False), (2369, True), (1486, False)]  ok (7.4s)
+[5,16] my drat-trim re-run on claimant files: ['s VERIFIED'] (111.2s)

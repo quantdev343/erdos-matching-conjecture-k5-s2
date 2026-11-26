@@ -1,0 +1,15 @@
+direct k=3 n=9 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=56.0 dual_bound=56.0 EMC=56 gap=0.0 time=0.0s triples=280
+direct k=3 n=10 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=64.0 dual_bound=64.0 EMC=64 gap=0.0 time=0.1s triples=2800
+direct k=3 n=11 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=81.0 dual_bound=81.0 EMC=81 gap=0.0 time=0.3s triples=15400
+direct k=3 n=12 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=100.0 dual_bound=100.0 EMC=100 gap=0.0 time=1.0s triples=61600
+reduced k=3 n=9 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=56.0 dual_bound=56.0 EMC=56 gap=0.0 time=0.0s triples=280
+reduced k=3 n=10 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=63.99999999999998 dual_bound=63.99999999999998 EMC=64 gap=0.0 time=0.0s triples=280
+reduced k=3 n=11 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=81.0 dual_bound=81.0 EMC=81 gap=0.0 time=0.0s triples=280
+reduced k=3 n=12 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=100.0 dual_bound=100.0 EMC=100 gap=0.0 time=0.0s triples=280
+reduced k=3 n=15 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=169.0 dual_bound=169.0 EMC=169 gap=0.0 time=0.0s triples=280
+reduced k=4 n=12 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=330.0 dual_bound=330.0 EMC=330 gap=0.0 time=0.4s triples=5775
+reduced k=4 n=13 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=385.00000000000006 dual_bound=385.00000000000006 EMC=385 gap=0.0 time=0.8s triples=5775
+reduced k=4 n=14 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=506.0 dual_bound=506.0 EMC=506 gap=0.0 time=0.6s triples=5775
+reduced k=4 n=15 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=650.0 dual_bound=650.0 EMC=650 gap=0.0 time=0.5s triples=5775
+reduced k=4 n=16 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=819.0000000000001 dual_bound=819.0000000000001 EMC=819 gap=0.0 time=0.5s triples=5775
+reduced k=4 n=17 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=1015.0 dual_bound=1015.0 EMC=1015 gap=0.0 time=0.5s triples=5775

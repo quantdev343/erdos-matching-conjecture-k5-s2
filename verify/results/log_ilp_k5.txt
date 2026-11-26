@@ -1,0 +1,9 @@
+direct k=4 n=12 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=330.0 dual_bound=330.0 EMC=330 gap=0.0 time=0.4s triples=5775
+direct k=4 n=13 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=385.00000000000006 dual_bound=385.00000000000006 EMC=385 gap=0.0 time=8.4s triples=75075
+reduced k=5 n=22 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=10829.999999999996 dual_bound=10829.999999999996 EMC=10830 gap=0.0 time=59.9s triples=126126
+reduced k=5 n=21 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=8721.000000000002 dual_bound=8721.000000000002 EMC=8721 gap=0.0 time=69.2s triples=126126
+reduced k=5 n=20 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=6935.999999999998 dual_bound=6935.999999999998 EMC=6936 gap=0.0 time=71.5s triples=126126
+reduced k=5 n=19 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=5440.0 dual_bound=5440.0 EMC=5440 gap=0.0 time=79.7s triples=126126
+reduced k=5 n=15 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=2002.0000000000123 dual_bound=2002.0000000000123 EMC=2002 gap=0.0 time=25.4s triples=126126
+reduced k=5 n=23 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=13299.999999999998 dual_bound=13299.999999999998 EMC=13300 gap=0.0 time=61.1s triples=126126
+reduced k=5 n=24 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=16169.999999999998 dual_bound=16169.999999999998 EMC=16170 gap=0.0 time=61.6s triples=126126

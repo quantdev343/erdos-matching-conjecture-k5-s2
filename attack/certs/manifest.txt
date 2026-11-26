@@ -1,0 +1,27 @@
+# file  bytes(uncompressed)  status
+# shipped    -> <file>.gz is in this folder
+# regenerate -> not shipped; rebuild with the command in the README and compare with sha256.txt
+emc_k4_n13.cnf             2316991  shipped (emc_k4_n13.cnf.gz, 466068 bytes)
+emc_k4_n13.drat              46078  shipped (emc_k4_n13.drat.gz, 13855 bytes)
+emc_k4_n14.cnf             2445963  shipped (emc_k4_n14.cnf.gz, 486042 bytes)
+emc_k4_n14.drat              45908  shipped (emc_k4_n14.drat.gz, 13606 bytes)
+emc_k4_n15.cnf             2572850  shipped (emc_k4_n15.cnf.gz, 512757 bytes)
+emc_k4_n15.drat              17684  shipped (emc_k4_n15.drat.gz, 5005 bytes)
+emc_k4_n16.cnf             2698736  shipped (emc_k4_n16.cnf.gz, 547838 bytes)
+emc_k4_n16.drat              19834  shipped (emc_k4_n16.drat.gz, 5201 bytes)
+emc_k4_n17.cnf             2817904  shipped (emc_k4_n17.cnf.gz, 585487 bytes)
+emc_k4_n17.drat              23421  shipped (emc_k4_n17.drat.gz, 6456 bytes)
+emc_k5_n16.cnf            92518327  regenerate
+emc_k5_n16.drat          139764891  regenerate
+emc_k5_n17.cnf            98830956  regenerate
+emc_k5_n17.drat           80013573  regenerate
+emc_k5_n18.cnf           105058111  regenerate
+emc_k5_n18.drat           43749400  shipped (emc_k5_n18.drat.gz, 6465527 bytes)
+emc_k5_n19.cnf           110991065  regenerate
+emc_k5_n19.drat             423403  shipped (emc_k5_n19.drat.gz, 114855 bytes)
+emc_k5_n20.cnf           116452787  regenerate
+emc_k5_n20.drat             471773  shipped (emc_k5_n20.drat.gz, 126034 bytes)
+emc_k5_n21.cnf           122199434  regenerate
+emc_k5_n21.drat             493192  shipped (emc_k5_n21.drat.gz, 129011 bytes)
+emc_k5_n22.cnf           128316516  shipped (emc_k5_n22.cnf.gz, 18804437 bytes)
+emc_k5_n22.drat             629255  shipped (emc_k5_n22.drat.gz, 167017 bytes)

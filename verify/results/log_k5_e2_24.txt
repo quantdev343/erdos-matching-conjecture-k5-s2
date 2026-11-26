@@ -1,0 +1,1 @@
+k=5 n=24 value=16170 star_w=16170 clique_w=2002 | SAT@value ok (|G|=1716, w=16170, 21.5s) | UNSAT@value+1 vars=180837 clauses=12094358 solve=18.6s | drat-trim: ['s VERIFIED'] check=22.9s drat_bytes=854175 | sha256 cnf=3925e7b61d13976b drat=c67fab83bedf25c7

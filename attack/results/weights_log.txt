@@ -1,0 +1,4 @@
+weights ok k = 3
+weights ok k = 4
+weights ok k = 5
+weights ok k = 6

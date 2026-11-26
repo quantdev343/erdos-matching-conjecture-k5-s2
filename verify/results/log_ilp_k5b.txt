@@ -1,0 +1,3 @@
+reduced k=5 n=18 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=4200.000000000001 dual_bound=4200.000000000001 EMC=4200 gap=0.0 time=132.2s triples=126126
+reduced k=5 n=17 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=3185.0000000000005 dual_bound=3185.0000000000005 EMC=3185 gap=0.0 time=176.1s triples=126126
+reduced k=5 n=16 status=0 (Optimization terminated successfully. (HiGHS Status 7: Optimal)) opt=2366.0000000000005 dual_bound=2366.0000000000005 EMC=2366 gap=0.0 time=411.7s triples=126126

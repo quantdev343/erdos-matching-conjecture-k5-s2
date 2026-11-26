@@ -1,0 +1,95 @@
+# file  bytes(uncompressed)  status
+# shipped    -> <file>.gz is in this folder
+# regenerate -> not shipped; rebuild with the command in the README and compare with sha256.txt
+v_k3_n9.cnf                  25615  shipped (v_k3_n9.cnf.gz, 5450 bytes)
+v_k3_n9.drat                 16551  shipped (v_k3_n9.drat.gz, 4464 bytes)
+v_k3_n9_e2.cnf               44682  shipped (v_k3_n9_e2.cnf.gz, 12725 bytes)
+v_k3_n9_e2.drat               5412  shipped (v_k3_n9_e2.drat.gz, 1571 bytes)
+v_k3_n10.cnf                 27036  shipped (v_k3_n10.cnf.gz, 5695 bytes)
+v_k3_n10.drat                 8427  shipped (v_k3_n10.drat.gz, 2273 bytes)
+v_k3_n10_e2.cnf              73728  shipped (v_k3_n10_e2.cnf.gz, 19242 bytes)
+v_k3_n10_e2.drat              6231  shipped (v_k3_n10_e2.drat.gz, 1784 bytes)
+v_k3_n11.cnf                 32475  shipped (v_k3_n11.cnf.gz, 6770 bytes)
+v_k3_n11.drat                28081  shipped (v_k3_n11.drat.gz, 7315 bytes)
+v_k3_n11_e2.cnf              70488  shipped (v_k3_n11_e2.cnf.gz, 18467 bytes)
+v_k3_n11_e2.drat              6729  shipped (v_k3_n11_e2.drat.gz, 1934 bytes)
+v_k3_n12.cnf                 27066  shipped (v_k3_n12.cnf.gz, 5713 bytes)
+v_k3_n12.drat                 3540  shipped (v_k3_n12.drat.gz, 1087 bytes)
+v_k3_n12_e2.cnf              70034  shipped (v_k3_n12_e2.cnf.gz, 18185 bytes)
+v_k3_n12_e2.drat              6291  shipped (v_k3_n12_e2.drat.gz, 1809 bytes)
+v_k3_n13.cnf                 35565  shipped (v_k3_n13.cnf.gz, 7334 bytes)
+v_k3_n13.drat                 6311  shipped (v_k3_n13.drat.gz, 1906 bytes)
+v_k3_n14.cnf                 34073  shipped (v_k3_n14.cnf.gz, 7057 bytes)
+v_k3_n14.drat                 4819  shipped (v_k3_n14.drat.gz, 1380 bytes)
+v_k3_n15.cnf                 39270  shipped (v_k3_n15.cnf.gz, 7992 bytes)
+v_k3_n15.drat                 3954  shipped (v_k3_n15.drat.gz, 981 bytes)
+v_k3_n15_e2.cnf              55452  shipped (v_k3_n15_e2.cnf.gz, 14992 bytes)
+v_k3_n15_e2.drat              2076  shipped (v_k3_n15_e2.drat.gz, 605 bytes)
+v_k3_n16.cnf                 27550  shipped (v_k3_n16.cnf.gz, 5859 bytes)
+v_k3_n16.drat                 2973  shipped (v_k3_n16.drat.gz, 936 bytes)
+v_k3_n17.cnf                 35806  shipped (v_k3_n17.cnf.gz, 7353 bytes)
+v_k3_n17.drat                 4385  shipped (v_k3_n17.drat.gz, 1361 bytes)
+v_k3_n18.cnf                 37629  shipped (v_k3_n18.cnf.gz, 7716 bytes)
+v_k3_n18.drat                 2051  shipped (v_k3_n18.drat.gz, 628 bytes)
+v_k3_n20.cnf                 35874  shipped (v_k3_n20.cnf.gz, 7416 bytes)
+v_k3_n20.drat                 5409  shipped (v_k3_n20.drat.gz, 1513 bytes)
+v_k3_n20_e2.cnf              81256  shipped (v_k3_n20_e2.cnf.gz, 21594 bytes)
+v_k3_n20_e2.drat              4169  shipped (v_k3_n20_e2.drat.gz, 1173 bytes)
+v_k3_n25.cnf                 35754  shipped (v_k3_n25.cnf.gz, 7369 bytes)
+v_k3_n25.drat                 1970  shipped (v_k3_n25.drat.gz, 579 bytes)
+v_k3_n30.cnf                 45769  shipped (v_k3_n30.cnf.gz, 9181 bytes)
+v_k3_n30.drat                 1086  shipped (v_k3_n30.drat.gz, 335 bytes)
+v_k4_n12.cnf                253283  regenerate
+v_k4_n12.drat             20681791  regenerate
+v_k4_n12_e2.cnf             586559  shipped (v_k4_n12_e2.cnf.gz, 147882 bytes)
+v_k4_n12_e2.drat             74271  shipped (v_k4_n12_e2.drat.gz, 21417 bytes)
+v_k4_n13.cnf                264605  regenerate
+v_k4_n13.drat             26017836  regenerate
+v_k4_n13_e2.cnf            2374336  shipped (v_k4_n13_e2.cnf.gz, 437487 bytes)
+v_k4_n13_e2.drat           2604357  shipped (v_k4_n13_e2.drat.gz, 432663 bytes)
+v_k4_n14.cnf                303951  regenerate
+v_k4_n14.drat             15638538  regenerate
+v_k4_n14_e2.cnf            3414744  shipped (v_k4_n14_e2.cnf.gz, 598496 bytes)
+v_k4_n14_e2.drat             57229  shipped (v_k4_n14_e2.drat.gz, 16677 bytes)
+v_k4_n15.cnf                267253  shipped (v_k4_n15.cnf.gz, 53743 bytes)
+v_k4_n15.drat              1820189  shipped (v_k4_n15.drat.gz, 391730 bytes)
+v_k4_n15_e2.cnf            3935526  shipped (v_k4_n15_e2.cnf.gz, 675713 bytes)
+v_k4_n15_e2.drat             63611  shipped (v_k4_n15_e2.drat.gz, 17605 bytes)
+v_k4_n16.cnf                327904  shipped (v_k4_n16.cnf.gz, 63616 bytes)
+v_k4_n16.drat              3315177  shipped (v_k4_n16.drat.gz, 701948 bytes)
+v_k4_n16_e2.cnf            1656774  shipped (v_k4_n16_e2.cnf.gz, 342281 bytes)
+v_k4_n16_e2.drat            105849  shipped (v_k4_n16_e2.drat.gz, 29391 bytes)
+v_k4_n17.cnf                317800  shipped (v_k4_n17.cnf.gz, 61977 bytes)
+v_k4_n17.drat              2894198  shipped (v_k4_n17.drat.gz, 583310 bytes)
+v_k4_n17_e2.cnf            6206047  shipped (v_k4_n17_e2.cnf.gz, 1022334 bytes)
+v_k4_n17_e2.drat             78528  shipped (v_k4_n17_e2.drat.gz, 21617 bytes)
+v_k4_n18.cnf                353322  shipped (v_k4_n18.cnf.gz, 67607 bytes)
+v_k4_n18.drat              3066652  shipped (v_k4_n18.drat.gz, 638060 bytes)
+v_k4_n19.cnf                272344  shipped (v_k4_n19.cnf.gz, 54517 bytes)
+v_k4_n19.drat               321709  shipped (v_k4_n19.drat.gz, 60513 bytes)
+v_k4_n20.cnf                331360  shipped (v_k4_n20.cnf.gz, 63969 bytes)
+v_k4_n20.drat               479089  shipped (v_k4_n20.drat.gz, 79508 bytes)
+v_k5_n15_e2.cnf            8407413  regenerate
+v_k5_n15_e2.drat          89907795  regenerate
+v_k5_n16_e2.cnf           88663020  regenerate
+v_k5_n16_e2.drat         235507194  regenerate
+v_k5_n17_e2.cnf          141159151  regenerate
+v_k5_n17_e2.drat         214081053  regenerate
+v_k5_n18_e2.cnf          179413149  regenerate
+v_k5_n18_e2.drat         219508805  regenerate
+v_k5_n19_e2.cnf          114513664  regenerate
+v_k5_n19_e2.drat            961040  shipped (v_k5_n19_e2.drat.gz, 250788 bytes)
+v_k5_n20_e2.cnf          301451049  regenerate
+v_k5_n20_e2.drat         354707176  regenerate
+v_k5_n21_e2.cnf           67718395  shipped (v_k5_n21_e2.cnf.gz, 13485755 bytes)
+v_k5_n21_e2.drat            275436  shipped (v_k5_n21_e2.drat.gz, 74726 bytes)
+v_k5_n22.cnf               3709119  shipped (v_k5_n22.cnf.gz, 713290 bytes)
+v_k5_n22.drat            104164924  shipped (v_k5_n22.drat.gz, 22545414 bytes)
+v_k5_n22_e2.cnf          261341550  regenerate
+v_k5_n22_e2.drat            766911  shipped (v_k5_n22_e2.drat.gz, 195842 bytes)
+v_k5_n23_p.cnf             4126415  regenerate
+v_k5_n23_p.drat          236031688  regenerate
+v_k5_n23_e2.cnf          221810827  regenerate
+v_k5_n23_e2.drat            738605  shipped (v_k5_n23_e2.drat.gz, 192390 bytes)
+v_k5_n24_e2.cnf          287437965  regenerate
+v_k5_n24_e2.drat            854175  shipped (v_k5_n24_e2.drat.gz, 218255 bytes)

@@ -1,0 +1,6 @@
+__pycache__/
+regen/
+check/
+drat-trim/
+*.cnf
+*.drat
