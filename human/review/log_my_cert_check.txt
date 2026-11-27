@@ -1,0 +1,5 @@
+../certs_n19.json A2: bound = 4978.500000, floor = 4978, T = 5440, OK = True
+../certs_n19.json A1a: bound = 5264.375009, floor = 5264, T = 5440, OK = True
+../certs_n19.json A1b: bound = 4779.833333, floor = 4779, T = 5440, OK = True
+../certs_n19_B.json B: bound = 5440.000000, floor = 5440, T = 5440, OK = True
+n=19 certificates: all four leaves verified; leaves are an exhaustive case split

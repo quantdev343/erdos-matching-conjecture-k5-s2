@@ -57,6 +57,34 @@ Searches were made on 2026-11-26 using web search plus arXiv abstract and HTML p
   - We did not read them in full. We have **not** ruled out that they already cover $n=13..17$.
   - So for $k=4$ we claim only the certificates, not novelty.
 
+## Human proof for $n\ge 20$ (and a lemma for every $k$)
+
+The computer certificates are not the only evidence. [`human/PROOF.md`](human/PROOF.md), about 5 pages, gives a **human-readable proof of the $k=5$, $s=2$ case for every $n\ge 20$**. It does not use Frankl 2013. Its only external inputs are the shifting lemma and Kleitman's averaging bound at $n=3k$.
+
+| $n$ | how it is proved |
+|---|---|
+| 15 | Kleitman 1968 |
+| 16, 17, 18 | the SAT/DRAT certificates above |
+| 19 | a small exact LP certificate (about 7k rational multipliers), checked by two independent programs: `human/check_certs.py` and `human/review/my_cert_check.py` |
+| $\ge 20$ | **human proof** (`human/PROOF.md`) |
+
+- **Theorem B (any $k$, $n\ge 3k+1$).** If every member of the shifted trace containing $3k$ meets $\lbrace 1,2\rbrace$, then the family satisfies EMC. The proof is a double count over partition triples that separate 1 and 2.
+- **The remaining case**, where some member avoids $\lbrace 1,2\rbrace$ and contains $3k$, is handled by a stability chain:
+  - Kleitman's bound at levels $k=3,4,5$;
+  - a Katona-circle bound for cross-intersecting families;
+  - Theorem B at lower levels.
+  - The chain closes for $n\ge 20$.
+- The extension to general $k$ is **not** claimed. The chain should give some threshold $n_0(k)$, but this is not proved.
+
+**Independent review:** [`human/review/INDEPENDENT_REVIEW.md`](human/review/INDEPENDENT_REVIEW.md). The reviewer re-derived every lemma and found no error, then re-checked the $n=19$ certificate with separately written code. Re-run the checks:
+
+```sh
+cd human
+python verify_numbers.py
+python check_certs.py certs_n19.json certs_n19_B.json
+cd review && python my_cert_check.py ../certs_n19.json ../certs_n19_B.json
+```
+
 ## The reduction (what the certificates rely on)
 
 Notation: $k$-sets are sorted tuples $A=(a_1<\dots<a_k)$, and $B\le A$ means $b_i\le a_i$ for all $i$. Here $s=2$, so "no 3 pairwise disjoint members" means $\nu(\mathcal F)\le 2$. We write $m=3k$; for $k=5$, $m=15$.

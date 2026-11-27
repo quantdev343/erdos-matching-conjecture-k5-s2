@@ -1,0 +1,23 @@
+﻿sum d4 15..19 = 196397/504 389.6765873015873 ; 15..18 = 212.9484126984127
+chain ok
+H2(6)=10  claimed bound max(R+2,10)=10
+H2(7)=10  claimed bound max(R+2,10)=10
+H2(8)=10  claimed bound max(R+2,10)=10
+H2(9)=11  claimed bound max(R+2,10)=11
+Thm B ILP k=2 n=7: opt 11, T=11
+Thm B ILP k=2 n=8: opt 13, T=13
+Thm B ILP k=2 n=9: opt 15, T=15
+Thm B ILP k=2 n=10: opt 17, T=17
+Thm B ILP k=2 n=11: opt 19, T=19
+Thm B ILP k=2 n=12: opt 21, T=21
+Thm B ILP k=3 n=10: opt 64, T=64
+Thm B ILP k=3 n=11: opt 81, T=81
+Thm B ILP k=3 n=12: opt 100, T=100
+Thm B ILP k=3 n=13: opt 121, T=121
+Thm B ILP k=3 n=14: opt 144, T=144
+Thm B ILP k=3 n=15: opt 169, T=169
+Thm B ILP k=4 n=13: opt 385, T=385
+Thm B ILP k=4 n=14: opt 506, T=506
+Thm B ILP k=4 n=16: opt 819, T=819
+Thm B ILP k=4 n=20: opt 1785, T=1785
+Theorem B ILP checks ok

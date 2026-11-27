@@ -1,0 +1,11 @@
+﻿k=3 M 12 exact deficit 20 human bound 8.0
+k=3 M 13 exact deficit 27 human bound 14.666666666666666
+k=3 M 14 exact deficit 35 human bound 21.666666666666668
+k=3 M 15 exact deficit 44 human bound 29.714285714285715
+k=3 M 16 exact deficit 54 human bound 38.791666666666664
+k=3 M 17 exact deficit 65 human bound 48.888888888888886
+k=4 N 15 exact deficit 83 human bound -0.6666666666666666
+k=4 N 16 exact deficit 119 human bound 29.047619047619047
+k=4 N 17 exact deficit 164 human bound 67.83928571428571
+k=4 N 18 exact deficit 219 human bound 116.72817460317461
+k=4 N 19 exact deficit 285 human bound 176.7281746031746
