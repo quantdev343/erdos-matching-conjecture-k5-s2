@@ -1,0 +1,32 @@
+(a0) order == closure of elementary shifts on C([9],3): True
+(a0) order == closure of elementary shifts on C([10],4): True
+(a0) order == closure of elementary shifts on C([8],2): True
+(a) shifting k=2 n=9: 60 random families (with/without 4-matching: {False: 13, True: 47}); size preserved, no 4-matching created, fixed point down-set: OK
+(a) shifting k=2 n=10: 40 random families (with/without 4-matching: {True: 37, False: 3}); size preserved, no 4-matching created, fixed point down-set: OK
+(a) shifting k=3 n=12: 15 random families (with/without 4-matching: {True: 15}); size preserved, no 4-matching created, fixed point down-set: OK
+(b) partition lemma k=2 s=3 n=9: 300 random shifted families, agree in all (True/False counts {True: 204, False: 96})
+(b) partition lemma k=2 s=3 n=11: 300 random shifted families, agree in all (True/False counts {False: 53, True: 247})
+(b) partition lemma k=3 s=3 n=12: 120 random shifted families, agree in all (True/False counts {True: 50, False: 70})
+(b) partition lemma k=3 s=3 n=13: 80 random shifted families, agree in all (True/False counts {True: 45, False: 35})
+(b) partition lemma k=3 s=3 n=14: 60 random shifted families, agree in all (True/False counts {True: 44, False: 16})
+(c) fibre formula C(n-m+t,t) exact for k=2 s=3 m=8 n=8..16 (all A enumerated)
+(c) fibre formula C(n-m+t,t) exact for k=3 s=3 m=12 n=12..19 (all A enumerated)
+(c) fibre formula C(n-m+t,t) exact for k=4 s=3 m=16 n=16..26 (all A enumerated)
+(c) fibre formula C(n-m+t,t) exact for k=4 s=2 m=12 n=12..20 (all A enumerated)
+(c) fibre formula C(n-m+t,t) exact for k=3 s=2 m=9 n=9..16 (all A enumerated)
+(c) fibre formula C(n-m+t,t) exact for k=5 s=3 m=20 n=20..23 (all A enumerated)
+(c) fibre formula C(n-m+t,t) exact for k=2 s=4 m=10 n=10..14 (all A enumerated)
+(c') B*(A) is the max element of C([m],k) below A (k=3,s=3,n=15): OK
+(c''/d) random shifted F (k=3,s=3,n=16): B*(F) subset of F, |F| <= sum_{trace} w: OK
+(e) star trace |1105| and clique trace |1365| (k=4,s=3) shifted, no partition of [16]: OK
+   n=16: star weight 1105 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=17: star weight 1379 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=18: star weight 1695 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=19: star weight 2056 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=20: star weight 2465 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=21: star weight 2925 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=22: star weight 3439 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=23: star weight 4010 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=24: star weight 4641 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=25: star weight 5335 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365
+   n=26: star weight 6095 = C(n,4)-C(n-3,4) = |star in C([n],4)| ; clique weight 1365

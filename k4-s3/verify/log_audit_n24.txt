@@ -1,0 +1,2 @@
+[n=24] header: c EMC k=4 s=3 n=24: shifted trace model, sum >= 4642 (my T+1=4642); x-only clauses mine=2633085 theirs=2633085 equal=True
+[n=24] PB probes (w,sat): [(4681, True), (4685, True), (4730, True), (2702, False), (4743, True), (4741, True), (4689, True), (2740, False), (4642, True), (4674, True), (4686, True), (2793, False)]; star(w=4641) SAT=False; star+(4, 5, 6, 7) (w=4642) SAT=True; OK (3s)

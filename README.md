@@ -1,4 +1,4 @@
-# The Erdős Matching Conjecture for $k=5$, $s=2$: settled for every $n$
+# The Erdős Matching Conjecture: the cases $k=5$, $s=2$ and $k=4$, $s=3$, settled for every $n$
 
 **Source.** P. Erdős, *A problem on independent r-tuples*, Ann. Univ. Sci. Budapest. 8 (1965); listed as [erdosproblems #1020](https://www.erdosproblems.com/1020). On that page $r$ is our $k$, and the site's $k$ is our $s+1$.
 
@@ -56,6 +56,50 @@ Searches were made on 2026-11-26 using web search plus arXiv abstract and HTML p
   - They were reported to need $n\ge n_0$ or large $s$.
   - We did not read them in full. We have **not** ruled out that they already cover $n=13..17$.
   - So for $k=4$ we claim only the certificates, not novelty.
+
+## Second full case: $k=4$, $s=3$ (no 4 pairwise disjoint 4-sets)
+
+> **Theorem (computer-proved).** For every $17\le n\le 24$,
+> $$m(n,4,3)=\binom n4-\binom{n-3}4 .$$
+> Kleitman covers $n=16$ and Frankl 2013 covers $n\ge(2s+1)k-s=25$. So the Erdős Matching Conjecture holds for $k=4$, $s=3$ and **all** $n$.
+
+| $n$ | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+|---|---|---|---|---|---|---|---|---|
+| $m(n,4,3)$ | 1379 | 1695 | 2056 | 2465 | 2925 | 3439 | 4010 | 4641 |
+
+**Method.** The same reduction, re-proved for general $(k,s)$ with $m=k(s+1)$:
+- shifting;
+- a shifted family has $s+1$ disjoint members iff $s+1$ of its members partition $[m]$;
+- projection into $\binom{[m]}{k}$ with fibre weights $\binom{n-m+t}{t}$.
+
+The encoding has 1820 set variables and all 2,627,625 partitions of $[16]$ into four 4-sets.
+
+**Verification.** There are two independently written pipelines:
+- [`k4-s3/attack/`](k4-s3/attack/): the first pipeline;
+- [`k4-s3/verify/`](k4-s3/verify/): the independent pipeline, whose code was written before looking at the first.
+
+Each pipeline:
+- gives drat-trim-verified UNSAT certificates for every $n=17..24$;
+- reproduces Kleitman ($n=16$) and Frankl ($n=25,26$) exactly;
+- has an exact ILP that agrees for every $n=16..26$.
+
+There are also two cross-checks at $n=17$:
+- an **unreduced** SAT model over all of $\binom{[17]}{4}$, drat-trim verified;
+- a direct MILP over all 44,669,625 four-matchings of $[17]$.
+
+The independent pipeline also ran drat-trim on the first pipeline's certificates and audited its CNFs clause by clause.
+
+**Files.**
+- Shipped: the small proofs ($n=20..24$, gzipped), every drat-trim log, and full sha256 tables.
+- Not shipped: the CNFs (about 100 MB each) and the $n=17..19$ proofs. The generators are deterministic: `make_cnf.py` reproduces the CNFs byte for byte, which was confirmed for $n=20$ and $24$.
+
+**Literature.**
+- The 2026 $k=4$ papers do not reach $s=3$ at small $n$:
+  - arXiv:2602.19230 needs $n\ge 10^{10^7}$;
+  - arXiv:2605.26060 needs $s\ge 6004$.
+- Frankl 2017 gives only $n=16$ here.
+
+**Partial result for $k=6$, $s=2$** (not complete). Certificates exist for $n=20,21,23,24,25,27$. $n=19$ resisted every attempt, so this case stays **open**.
 
 ## Human proof for $n\ge 20$ (and a lemma for every $k$)
 
